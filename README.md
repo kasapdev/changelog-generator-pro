@@ -1,6 +1,6 @@
 # Changelog Generator Pro
 
-[![CI](https://github.com/kasapdev/changelog-generator-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/kasapdev/changelog-generator-pro/actions/workflows/ci.yml)
+[![CI](https://github.com/kasapdev/changelog-generator-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/kasapdev/changelog-generator-pro/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Vanilla JS](https://img.shields.io/badge/Vanilla-JS-F7DF1E?logo=javascript&logoColor=black)
 
 Build a `CHANGELOG.md` that follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) spec — fast, private, and fully offline.
 
