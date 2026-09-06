@@ -168,7 +168,10 @@
     input.focus();
     input.select();
 
+    var done = false;
     function commit() {
+      if (done) return;
+      done = true;
       var val = input.value.trim();
       if (!val) {
         items.splice(idx, 1);
@@ -180,6 +183,8 @@
       renderMarkdown(); persist();
     }
     function cancel() {
+      if (done) return;
+      done = true;
       row.classList.remove('is-editing');
       input.remove();
     }
